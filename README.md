@@ -11,16 +11,20 @@ Get the latest version from [Releases](https://github.com/miriamschwab/vidklipp-
 3. Review each clip. VidKlipp cuts, frames and captions every clip by itself, and removes the ums. You can trim the start or end, fix a misheard word, cut words out, or put back an um it removed.
 4. Post them. Finished clips are saved as MP4 files, each with a captions file, in the folder you chose for that video.
 
-If you make clips for a series, a preset keeps what every video in it uses: an intro, an outro, a logo in the corner, the usual clip length, and the names and terms the transcript should spell correctly.
+If you make clips for a series, a preset keeps what every video in it uses: an intro, an outro, a logo in the corner, background music, caption colours, the usual clip length, and the names and terms the transcript should spell correctly. A clip keeps the preset as it was when the clip was made, so changing a preset only reaches older clips when you apply it to them.
 
 ## Install
 
-1. Download `VidKlipp-<version>.zip` from the latest release and open it.
+1. Download `VidKlipp-<version>.zip` from the [latest release](https://github.com/miriamschwab/vidklipp-releases/releases/latest) and open it.
 2. Drag VidKlipp into your Applications folder.
-3. Open it. The first time, macOS says it can't check the app: open System Settings, go to Privacy & Security, and click **Open Anyway**.
-4. On first launch, VidKlipp downloads the tools it needs (about 2 GB). Keep it open until that's done, which only happens once.
+3. Open VidKlipp. macOS shows a box saying "Apple could not verify 'VidKlipp' is free of malware", because this early version isn't signed with an Apple developer certificate yet. Click **Done**, not Move to Trash.
+4. Open System Settings, go to **Privacy & Security**, and scroll down to the Security section. Next to "VidKlipp was blocked to protect your Mac", click **Open Anyway**, and confirm with your password or Touch ID.
+5. Open VidKlipp again from Applications. If macOS asks once more, click **Open Anyway**. You only do steps 3 to 5 once.
+6. On first launch, VidKlipp downloads the tools it needs (about 2 GB). Keep it open until that's done, which only happens once.
 
 VidKlipp needs a Mac with Apple silicon (M1 or later).
+
+When a new version comes out, a bar at the top of VidKlipp links to it. Quit VidKlipp, download the new zip, and drag the new copy into Applications. Your projects and presets stay as they are.
 
 ## Who made it
 
